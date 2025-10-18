@@ -1,14 +1,21 @@
 package com.school;
 
 public class Course {
-    String courseId;
-    String courseName;
+    private static int nextCourseId = 101; // auto-increment counter
+    private int courseId;
+    private String courseName;
 
-    public void setDetails(String id, String CName) {
-        this.courseId = id;
-        this.courseName = CName;
+    public Course(String courseName) {
+        this.courseId = nextCourseId++;
+        this.courseName = courseName;
     }
-    public void displayDetails() {
-        System.out.println("Course ID: " + this.courseId + ", Name: " + this.courseName);
+
+    // Getters
+    public int getCourseId() {
+        return courseId;
+    }
+
+    public String getCourseName() {
+        return courseName;
     }
 }
