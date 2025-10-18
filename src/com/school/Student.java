@@ -1,15 +1,49 @@
+// package com.school;
+
+// public class Student extends Person{
+//     // private int studentId;
+//     // private String name;
+
+//     // public Student(int studentId, String name) {
+//     //     this.studentId = studentId;
+//     //     this.name = name;
+//     // }
+
+//     // // Getters
+//     // public int getStudentId() {
+//     //     return studentId;
+//     // }
+
+//     // public String getName() {
+//     //     return name;
+//     // }
+// private String gradeLevel;
+
+// public Student(String name, String gradeLevel){
+    
+// }
+
+// }
+
+
 package com.school;
 
-public class Student {
-    int studentId;
-    String name;
+public class Student extends Person {
+    private String gradeLevel;
 
-    public void setDetails(int id, String studentName) {  // ✅ capital S
-        this.studentId = id;
-        this.name = studentName;
+    public Student(String name, String gradeLevel) {
+        super(name); // Person assigns auto ID
+        this.gradeLevel = gradeLevel;
     }
 
+    public String getGradeLevel() {
+        return gradeLevel;
+    }
+
+    @Override
     public void displayDetails() {
-        System.out.println("Student ID: " + this.studentId + ", Name: " + this.name);
+        super.displayDetails();
+        System.out.println("Role: Student, Grade Level: " + gradeLevel);
     }
 }
+
